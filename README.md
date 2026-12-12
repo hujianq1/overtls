@@ -5,7 +5,6 @@ OverTLS 独立服务器一键安装脚本
 - https://github.com/ShadowsocksR-Live/overtls
 - 默认固定版本：`v0.3.18`
 
-脚本不连接、不安装到你的博客服务器；需要你下载后在目标服务器运行。
 
 ## 1. 兼容范围——不能承诺“所有版本、所有 CPU”
 
